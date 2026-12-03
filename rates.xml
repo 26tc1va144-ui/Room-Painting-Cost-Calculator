@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<paints>
+  <paint id="1"><name>Economy Distemper</name><type>Interior</type><price>180</price><coverage>120</coverage></paint>
+  <paint id="2"><name>Interior Emulsion</name><type>Interior</type><price>350</price><coverage>100</coverage></paint>
+  <paint id="3"><name>Premium Emulsion</name><type>Interior</type><price>520</price><coverage>110</coverage></paint>
+  <paint id="4"><name>Exterior Weatherproof</name><type>Exterior</type><price>450</price><coverage>90</coverage></paint>
+</paints>

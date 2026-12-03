@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculator | PaintCalc</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>PaintCalc</h1><button id="menuBtn" aria-label="Menu">&#9776;</button><nav id="nav"><ul><li><a href="index.html">Home</a></li><li><a href="calculator.html">Calculator</a></li><li><a href="guide.html">Paint Guide</a></li><li><a href="rates.html">Rates (XML)</a></li><li><a href="contact.html">Contact</a></li></ul><button id="themeBtn">Dark mode</button></nav></header>
+<main>
+<h2>Painting cost calculator</h2>
+<div class="flex">
+<form id="roomForm" class="panel" novalidate><h3>Room dimensions (ft)</h3>
+<label for="rName">Room name</label><input type="text" id="rName">
+<div class="flex"><div><label for="len">Length</label><input type="number" id="len" min="0" step="0.1"></div><div><label for="wid">Width</label><input type="number" id="wid" min="0" step="0.1"></div><div><label for="hei">Height</label><input type="number" id="hei" min="0" step="0.1" value="10"></div></div>
+<div class="flex"><div><label for="doors">Doors</label><input type="number" id="doors" min="0" value="1"></div><div><label for="wins">Windows</label><input type="number" id="wins" min="0" value="1"></div></div>
+<label><input type="checkbox" id="ceil" checked> Paint ceiling</label>
+<button class="btn" type="submit">Add room</button><p class="err" id="roomErr"></p></form>
+<form class="panel" onsubmit="return false"><h3>Paint and costs</h3>
+<label for="paintType">Paint</label><select id="paintType"></select>
+<div class="flex"><div><label for="price">Price (&#8377;/litre)</label><input type="number" id="price" value="350"></div><div><label for="cov">Coverage (sq ft/litre)</label><input type="number" id="cov" value="100"></div></div>
+<div class="flex"><div><label for="coats">Coats</label><input type="number" id="coats" min="1" value="2"></div><div><label for="labour">Labour (&#8377;/sq ft)</label><input type="number" id="labour" value="15"></div><div><label for="gst">GST %</label><input type="number" id="gst" value="18"></div></div>
+<label for="color">Preview colour</label><input type="color" id="color" value="#0f7c8a"><div id="swatch">Your wall colour</div></form></div>
+<h3>Rooms added</h3><div class="scroll"><table><caption>Rooms and paintable area</caption><thead><tr><th>Room</th><th>Size</th><th>Area (sq ft)</th><th>Action</th></tr></thead><tbody id="roomBody"></tbody></table></div>
+<h3>Estimate</h3><div id="bill" class="bill"></div>
+</main>
+<footer><p>Web Technology Lab (34261107) &middot; Home Painting Cost Calculator &middot; MITS Gwalior</p></footer>
+<script src="script.js"></script></body></html>

@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rates | PaintCalc</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>PaintCalc</h1><button id="menuBtn" aria-label="Menu">&#9776;</button><nav id="nav"><ul><li><a href="index.html">Home</a></li><li><a href="calculator.html">Calculator</a></li><li><a href="guide.html">Paint Guide</a></li><li><a href="rates.html">Rates (XML)</a></li><li><a href="contact.html">Contact</a></li></ul><button id="themeBtn">Dark mode</button></nav></header>
+<main>
+<h2>Paint rates (loaded from rates.xml)</h2>
+<table><caption>Paints read from the XML file using JavaScript</caption><thead><tr><th>Name</th><th>Type</th><th>Price (&#8377;/litre)</th><th>Coverage (sq ft/litre)</th></tr></thead><tbody id="rateBody"></tbody></table>
+<p id="rateNote" class="note"></p>
+<section><h2>Is your XML well-formed?</h2><p>Paste XML and check it. A well-formed file has one root element, properly closed and nested tags.</p>
+<form id="xmlForm"><label for="xmlText">XML text</label><textarea id="xmlText" rows="6">&lt;paint&gt;&lt;name&gt;Test&lt;/name&gt;&lt;/paint&gt;</textarea><button class="btn" type="submit">Check</button></form><p id="xmlResult" role="status"></p></section>
+</main>
+<footer><p>Web Technology Lab (34261107) &middot; Home Painting Cost Calculator &middot; MITS Gwalior</p></footer>
+<script src="script.js"></script></body></html>

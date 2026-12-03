@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paint Guide | PaintCalc</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>PaintCalc</h1><button id="menuBtn" aria-label="Menu">&#9776;</button><nav id="nav"><ul><li><a href="index.html">Home</a></li><li><a href="calculator.html">Calculator</a></li><li><a href="guide.html">Paint Guide</a></li><li><a href="rates.html">Rates (XML)</a></li><li><a href="contact.html">Contact</a></li></ul><button id="themeBtn">Dark mode</button></nav></header>
+<main>
+<h2>Paint Guide</h2><p>Typical room sizes and the paint they need (2 coats, 100 sq ft per litre).</p>
+<label for="filter">Search the table</label><input type="text" id="filter" placeholder="e.g. bedroom">
+<table id="guideTable"><caption>Approximate paint needed by room</caption><thead><tr><th>Room</th><th>Size (ft)</th><th>Wall + ceiling area (sq ft)</th><th>Litres (2 coats)</th></tr></thead><tbody>
+<tr><td>Bedroom</td><td>12 x 12 x 10</td><td>~500</td><td>~10</td></tr>
+<tr><td>Living room</td><td>16 x 14 x 10</td><td>~660</td><td>~13</td></tr>
+<tr><td>Kitchen</td><td>10 x 10 x 10</td><td>~350</td><td>~7</td></tr>
+<tr><td>Bathroom</td><td>8 x 6 x 9</td><td>~220</td><td>~4</td></tr></tbody></table>
+<section><h2>Painting tips</h2><ul><li>Clean and sand walls first.</li><li>Apply primer on new plaster.</li><li>Buy 5-10% extra for touch-ups.</li></ul>
+<details><summary>Why subtract doors and windows?</summary><p>They are not painted, so including them would overstate paint and cost.</p></details></section>
+</main>
+<footer><p>Web Technology Lab (34261107) &middot; Home Painting Cost Calculator &middot; MITS Gwalior</p></footer>
+<script src="script.js"></script></body></html>
